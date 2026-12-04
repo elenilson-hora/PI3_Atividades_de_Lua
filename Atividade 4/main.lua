@@ -1,5 +1,5 @@
-local Tiro = require "tiro"
-local Personagem = require "personagem"
+local Tiro = require "shot"
+local Personagem = require "character"
 local mensagem
 local tiros
 local inimigo
